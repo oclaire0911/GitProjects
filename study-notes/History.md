@@ -3,12 +3,26 @@
 5 PM summaries, newest first. Each entry: lesson covered, bug(s) found, tests written, weak spots, plan adjustment for next session.
 
 ## Summary
-- Sessions logged: 4
-- Plan v5 (day-based): days completed 1; current day 2 (not built); mode daily
-- Study files now saved by date in C:\Users\oclai\GitProjects\MMDDYYYY\
-- Last entry: 2026-12-16
+- Sessions logged: 6
+- Plan v5 (day-based): days completed 3; current day 4 (not built); mode daily
+- Study files saved by date in C:\Users\oclai\GitProjects\MMDDYYYY\; Git branch `study` pushed to GitHub
+- Last entry: 2026-12-18
 
 ## Entries
+### 2026-12-18 (Fri) — Day 3 done
+- Mapped all 12 if/elif/else branches; found the 4 untested (freight, review, P2, P3) and the `> 0.8` boundary bug. Spotted an ambiguous range in my summary.
+- Wrote 12 new tests (boundaries + negative: None, strings, typo severity, non-bool); read `DID NOT RAISE` as a spec gap (xfail). Fixed `>=`, added validation → 21 passed.
+- Learned parameter vs argument, default parameters, BVA both sides, ValueError vs TypeError, minimal fix vs scope creep. Q&A: rubric, pass/fail vs 1–5, pairwise.
+- Weak spots: "returns false" (say expected/got/line), `=<`, skipped the red run before fixing.
+- Done when: **Done**
+- Next session: Day 4 (loops/off-by-one). Run red BEFORE fixing; state each failure as "expected X, got Y, line N"; fix only the bug and list extras as recommendations.
+### 2026-12-17 (Thu) — Day 2 done
+- Predicted 4/5 tests; missed `"5" * 1` (string repetition → str). Read the failure (`assert '5' == 5`, quotes = str), fixed with int(text) → 5 passed.
+- Learned types, == vs is, isinstance, pytest.approx, int() limits, happy path vs negative coverage, generator expressions.
+- Q&A: entity extraction / slot filling — normalization, precision & recall per entity type, ambiguous dates, missing entities.
+- Fixed VS Code Pylance ("int is not defined") by reinstalling. Set up Git: branch `study` pushed; old branches deleted.
+- Done when: **Done**
+- Next session: Day 3 (if/elif/else). Predict TYPE as well as value for each return; include one negative test per function.
 ### 2026-12-16 (Wed) — Day 1 done (Plan v5 restart)
 - Ran pytest on her own machine for the first time (`py -m pytest -q`; `python` hit the Store alias). Read `..FE`: PASSED / FAILED / ERROR.
 - Explained the failure as expected 0, got 5, line 15: boundary bug `>` vs `>=`. Fixed the ERROR (missing coupons.json) and learned paths are relative to where pytest runs.
