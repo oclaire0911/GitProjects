@@ -40,3 +40,6 @@
 - Original run: 8 passed, 1 failed (test_judge_pass_at_boundary: assert 'review' == 'pass').
 - Her 20 tests on the original code: 17 passed, 3 failed (0.8 bug + 2 DID NOT RAISE).
 - After fix + validation: 21 passed.
+
+## Git
+- Git: committed "Day 3: if/elif/else branch map; fixed judge_label >= 0.8 bug + input validation (21 passed)" — pushed to origin/study (f648909..22afa54)
